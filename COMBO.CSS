@@ -1,0 +1,145 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+
+.CONTAINER{
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    overflow: hidden;
+}
+
+.CONTAINER::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, #ffdd00, #d9ff00bc, #ffdd00);
+  box-shadow: 0 0 20px #ffdd00, 0 0 40px #ff8800;
+  z-index: 5;
+}
+
+
+.CENCH{
+    flex: 1 1 50%;
+    background-image: url(Images/CENCH/CENCH\ PHOTO.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    transform: translateX(-100%);
+    animation: openLeft 1s ease-out forwards;
+}
+
+.DAVE{
+    flex: 1 1 50%;
+    background-image: url(Images/DAVE/IMG-20250828-WA0052.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    transform: translateX(100%);
+    animation: openRight 1s ease-out forwards;
+
+}
+
+@keyframes openLeft { to {transform: translateX(0); } }
+@keyframes openRight{ to {transform: translateX(0); } }
+
+/* Artist names */
+.NAME {
+  position: absolute;
+  /* bottom: 350px; */
+  /* margin-left: 260px; */
+  margin-top: 50px;
+  font-size: 3rem;                   /* bigger */
+  font-weight: bold;                  /* extra bold */
+  color: #fff;
+  letter-spacing: 2px;               /* spaced out for style */
+  text-transform: uppercase;
+  opacity: 0;
+  animation: fadeIn 1s ease forwards;
+  animation-delay: 1.3s;
+  z-index: 10;
+  transition: 0.4s ease;
+  /* flashy glowing text */
+  text-shadow: 0 0 10px #ffdd00,
+               0 0 20px #ff8800,
+               0 0 40px#ffdd00;
+}
+
+@keyframes fadeIn {
+  to {opacity:1;}
+}
+
+.CENCH .NAME { 
+    left: 20px; 
+    margin-left: 200px;
+}
+.DAVE .NAME { 
+    right: 20px; 
+    margin-right: 330px;
+}
+
+.NAME:hover {
+  color: #ffcc00; /* Gold glow on hover */
+  text-shadow: 0 0 15px #ffcc00;
+  cursor: pointer;
+  box-shadow: 0 0 20px #ffcc00, 0 0 40px #ffcc00;
+}
+.enter-btn {
+  margin-top: 20px;
+  padding: 12px 28px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: white;
+  background: transparent;
+  border: 4px solid #ffcc00;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+
+.button-container-cench {
+    margin-top: 100px;
+    margin-left: 330px;      
+}
+
+.button-container-dave {
+    margin-top: 100px;
+    margin-left: 360px;
+}
+
+.enter-btn:hover {
+  background: #ffcc00;
+  color: #000;
+  box-shadow: 0 0 20px #ffcc00, 0 0 40px #ffcc00;
+  cursor:pointer;
+}
+
+.enter-btn a {
+  color: white;
+  text-decoration: none;
+}
+
+.bio-left {
+  position: absolute;
+  bottom: 120px; /* just above the button */
+  left: 60px;
+  color: white;
+  font-size: 35px;
+  max-width: 250px;
+}
+
+.bio-right {
+  position: absolute;
+  /* bottom: 50px; */
+  right: 40px;
+  color: white;
+  font-size: 35px;
+  max-width: 250px;
+}
+

@@ -1,0 +1,81 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    padding-top: 0px;
+    margin-top: 0px;
+}
+
+.CONTAINER {
+    background-color: black;
+    width: 100%;
+    height: 800vh;
+    color: white;
+  
+}
+
+.HERO {
+    position: relative;
+   background-image: url(Images/DAVE/Dave\ background.jpg);
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-position: center;
+   margin: 0;
+   padding: 0;
+   height: 550px;
+   animation: bgZoom 5s ease-in-out infinite alternate;
+}
+
+@keyframes bgZoom {
+    from {background-size: 100%;}
+    to   { background-size: 110%;}
+}
+
+.OVERLAY {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.30); /* dark overlay, adjust opacity */
+}
+
+.HERO-CONT {
+    width: 100%;
+    padding-top: 10px;
+}
+ 
+.HERO-CONT H1{
+   color: black;
+   text-align: center;
+   font-weight: 500;
+   font-size: 22px;
+   border-radius: 8px;
+   border: 5px solid blue;
+   width: 100px;
+   padding: 10px 6px;
+   padding-top: 5px;
+   margin-left: 85%;
+   border-right: none;
+   border-left: none;
+   opacity: 0;
+   animation: fadeIn 5s ease forwards;
+}
+
+.HERO-CONT H2 {
+     font-weight: 520;
+   font-size: 25px;
+   margin-left: 30px;
+   opacity: 0;
+   animation: fadeIn 7s ease forwards;
+   animation-delay: 2s;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+    
+}
+
+.listen-btn {
+ 
+}
